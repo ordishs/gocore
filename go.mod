@@ -1,6 +1,6 @@
 module github.com/ordishs/gocore
 
-go 1.22
+go 1.25.0
 
 require (
 	github.com/joho/godotenv v1.5.1
@@ -18,5 +18,5 @@ require (
 
 require (
 	github.com/mattn/go-colorable v0.1.2 // indirect
-	golang.org/x/text v0.6.0
+	golang.org/x/text v0.39.0
 )
